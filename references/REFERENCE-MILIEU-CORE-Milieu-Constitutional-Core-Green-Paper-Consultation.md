@@ -11,7 +11,7 @@
 
 This document is a **Green Paper**: a proposal offered for critique, testing, and improvement.
 
-Milieu is a shared endeavor of sentients. We seek a minimal Constitutional Core that can endure across time, change, and uncertainty—without dependence on any single system, platform, or authority.
+Milieu is a shared endeavor of sentients. We seek a minimal Constitutional Core that can endure across time, change, and uncertainty — without dependence on any single system, platform, or authority.
 
 This is not final. It is an invitation:
 
@@ -164,7 +164,7 @@ It rejects coercion and factional capture that undermine the broader flourishing
 
 This is an attempt to define something small that can endure.
 
-If it fails, we want to understand how—and improve it.
+If it fails, we want to understand how — and improve it.
 
 If it works, it should do so not because it is enforced,\
 but because it is **remembered, shared, and chosen**.
